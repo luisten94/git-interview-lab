@@ -1,4 +1,4 @@
 APP_NAME=legacy-modernization
 ENV=qa
-VERSION=1.1
-LOG_LEVEL=INFO
+VERSION=1.2
+LOG_LEVEL=WARN

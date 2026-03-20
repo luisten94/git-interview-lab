@@ -1,5 +1,7 @@
+cat > app/config.txt <<'EOF'
 APP_NAME=legacy-modernization
 ENV=qa
 VERSION=1.2
 LOG_LEVEL=WARN
 TIMEOUT=30
+EOF
